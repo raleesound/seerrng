@@ -125,7 +125,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 673,
+          "line": 675,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'settings must be an object.'",
@@ -133,7 +133,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 809,
+          "line": 811,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'settings must be an object.'",
@@ -141,7 +141,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 937,
+          "line": 939,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'settings must be an object.'",
@@ -214,7 +214,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 763,
+          "line": 765,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'backend is invalid.'",
@@ -955,7 +955,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2405,
+          "line": 2421,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'Set Jellyfin as the active media server and enable media-server sign-in before enabling bridge sign-in.'",
@@ -2275,7 +2275,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 539,
+          "line": 540,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a valid port.`",
@@ -2566,7 +2566,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 900,
+          "line": 901,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "error instanceof Error ? error.message : 'PORT is invalid.'",
@@ -3116,7 +3116,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 392,
+          "line": 393,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'Settings body must be an object.'",
@@ -3336,7 +3336,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1520,
+          "line": 1521,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'Enter the configured Lumen companion address.'",
@@ -6307,7 +6307,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1434,
+          "line": 1435,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`defaultQuotas.${mediaType} must be an object.`",
@@ -6941,7 +6941,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1596,
+          "line": 1597,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'streamingRequestPolicy.enabled must be a boolean.'",
@@ -7570,7 +7570,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1293,
+          "line": 1294,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'ageGate must be an object.'",
@@ -7862,7 +7862,7 @@
       "callsites": [
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 621,
+          "line": 623,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'monitorNewItems is invalid.'",
@@ -8513,7 +8513,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1253,
+          "line": 1254,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`Unknown media category: ${key}.`",
@@ -9980,7 +9980,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1317,
+          "line": 1318,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'ageGate.maxTvCertification must be valid.'",
@@ -13193,7 +13193,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 905,
+          "line": 906,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'tls.httpsPort must differ from the HTTP PORT.'",
@@ -15265,7 +15265,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1480,
+          "line": 1481,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'defaultInterfaceTheme must be a built-in interface theme.'",
@@ -16636,7 +16636,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1409,
+          "line": 1410,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'defaultQuotas must be an object.'",
@@ -16969,7 +16969,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1326,
+          "line": 1327,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'ageGate.certificationCountry must be valid.'",
@@ -17032,7 +17032,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2948,
+          "line": 2964,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Unable to retrieve unimported Plex users.'",
@@ -17070,7 +17070,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1122,
+          "line": 1123,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'proxy hostname and port are required when proxy is enabled.'",
@@ -19056,7 +19056,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1308,
+          "line": 1309,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'ageGate.maxMovieCertification must be valid.'",
@@ -19630,7 +19630,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2318,
+          "line": 2334,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Only Music/Audiobook libraries can be reclassified between the two.'",
@@ -20012,7 +20012,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 998,
+          "line": 999,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'Add at least one administrator network before enabling the restriction.'",
@@ -20876,7 +20876,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2300,
+          "line": 2316,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Type is required.'",
@@ -21568,7 +21568,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 443,
+          "line": 444,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'applicationUrl must not contain credentials, a query, or a fragment.'",
@@ -22313,7 +22313,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 522,
+          "line": 523,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a valid hostname or IP address.`",
@@ -23926,7 +23926,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2151,
+          "line": 2167,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Library sync and episode order updates must be separate.'",
@@ -23934,7 +23934,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2599,
+          "line": 2615,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Library sync and episode order updates must be separate.'",
@@ -26037,7 +26037,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2099,
+          "line": 2115,
           "kind": "persisted-message-assignment",
           "field": "message",
           "expression": "'OK'",
@@ -26490,7 +26490,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1245,
+          "line": 1246,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'enabledMediaCategories must be an object.'",
@@ -27458,7 +27458,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1933,
+          "line": 1949,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'The current client IP must be included in the allowed networks before enabling or changing this restriction.'",
@@ -27681,7 +27681,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 810,
+          "line": 811,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'tls.mode must be a string.'",
@@ -29320,7 +29320,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 790,
+          "line": 791,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a valid number.`",
@@ -29345,7 +29345,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3126,
+          "line": 3142,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Invalid job schedule.'",
@@ -29353,7 +29353,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3171,
+          "line": 3187,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Invalid job schedule.'",
@@ -29361,7 +29361,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3204,
+          "line": 3220,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Invalid job schedule.'",
@@ -29369,7 +29369,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3229,
+          "line": 3245,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Invalid job schedule.'",
@@ -31082,7 +31082,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 820,
+          "line": 822,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'hostname is invalid.'",
@@ -31090,7 +31090,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 945,
+          "line": 947,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'hostname is invalid.'",
@@ -31498,7 +31498,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3089,
+          "line": 3105,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'This job cannot be canceled.'",
@@ -31628,7 +31628,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 922,
+          "line": 923,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'tls.httpAuthAcknowledged must be true before HTTP authentication can be enabled.'",
@@ -32381,7 +32381,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1606,
+          "line": 1607,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'streamingRequestPolicy.condition must be available or unavailable.'",
@@ -32949,7 +32949,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3027,
+          "line": 3043,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Unable to retrieve logs.'",
@@ -33934,7 +33934,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1582,
+          "line": 1583,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'streamingRequestPolicy must be an object.'",
@@ -34095,7 +34095,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2858,
+          "line": 2874,
           "kind": "app-error-candidate",
           "field": "message",
           "expression": "'Tautulli version not supported'",
@@ -34418,7 +34418,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3276,
+          "line": 3292,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Cache not found.'",
@@ -34426,7 +34426,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3280,
+          "line": 3296,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Cache not found.'",
@@ -34434,7 +34434,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3290,
+          "line": 3306,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Cache not found.'",
@@ -34442,7 +34442,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3305,
+          "line": 3321,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Cache not found.'",
@@ -34450,7 +34450,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3313,
+          "line": 3329,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Cache not found.'",
@@ -34751,7 +34751,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 423,
+          "line": 424,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a valid HTTP URL.`",
@@ -34765,7 +34765,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 587,
+          "line": 588,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a valid HTTP URL.`",
@@ -34811,7 +34811,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2867,
+          "line": 2883,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Unable to connect to Tautulli.'",
@@ -34868,7 +34868,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1278,
+          "line": 1279,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`Unknown default media category: ${key}.`",
@@ -37523,7 +37523,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2056,
+          "line": 2072,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Unable to connect to Plex.'",
@@ -37783,7 +37783,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1282,
+          "line": 1283,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`defaultEnabledMediaCategories.${key} must be a boolean.`",
@@ -38033,7 +38033,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 847,
+          "line": 848,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "error instanceof Error ? error.message : 'tls.hosts is invalid.'",
@@ -38267,7 +38267,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3084,
+          "line": 3100,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Job is running on another instance.'",
@@ -39307,7 +39307,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 447,
+          "line": 448,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'applicationUrl must be a valid HTTP URL.'",
@@ -39315,7 +39315,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 452,
+          "line": 453,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'applicationUrl must be a valid HTTP URL.'",
@@ -39506,7 +39506,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 308,
+          "line": 309,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'Episode order must be none, tmdb, or tvdb.'",
@@ -39685,7 +39685,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1398,
+          "line": 1399,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'mediaServerType must be valid.'",
@@ -39949,7 +39949,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2114,
+          "line": 2130,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Unable to retrieve Plex server list.'",
@@ -40412,7 +40412,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2388,
+          "line": 2404,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'enabled must be a boolean.'",
@@ -40618,7 +40618,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1388,
+          "line": 1389,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'defaultPermissions must be valid.'",
@@ -42938,7 +42938,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1615,
+          "line": 1616,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'streamingRequestPolicy.action must be reject, pending, or approve.'",
@@ -45542,7 +45542,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1270,
+          "line": 1271,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'defaultEnabledMediaCategories must be an object.'",
@@ -46607,7 +46607,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 570,
+          "line": 571,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a relative URL path.`",
@@ -46672,7 +46672,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 802,
+          "line": 803,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'tls must be an object.'",
@@ -47782,7 +47782,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3053,
+          "line": 3069,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Job is already running.'",
@@ -48133,7 +48133,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1066,
+          "line": 1067,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'proxy must be an object.'",
@@ -49110,7 +49110,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1572,
+          "line": 1573,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "error instanceof Error\n            ? error.message\n            : 'downloadPathMappings must contain valid path mappings.'",
@@ -49177,7 +49177,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3049,
+          "line": 3065,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Job not found.'",
@@ -49185,7 +49185,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3076,
+          "line": 3092,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Job not found.'",
@@ -49193,7 +49193,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3114,
+          "line": 3130,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Job not found.'",
@@ -49201,7 +49201,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3183,
+          "line": 3199,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Job not found.'",
@@ -49402,7 +49402,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1656,
+          "line": 1657,
           "kind": "app-error-candidate",
           "field": "message",
           "expression": "'Invalid log read limit.'",
@@ -50453,7 +50453,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3187,
+          "line": 3203,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Invalid job enabled setting.'",
@@ -50461,7 +50461,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 3195,
+          "line": 3211,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Invalid job enabled setting.'",
@@ -52024,7 +52024,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2123,
+          "line": 2139,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Library synchronization and updates require POST.'",
@@ -52032,7 +52032,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2571,
+          "line": 2587,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Library synchronization and updates require POST.'",
@@ -53189,7 +53189,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 293,
+          "line": 294,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'Library ID and episode order must be provided together.'",
@@ -54734,7 +54734,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1027,
+          "line": 1028,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'dnsCache must be an object.'",
@@ -56317,7 +56317,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 912,
+          "line": 913,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'tls.allowHttpAuth cannot be enabled while built-in HTTPS is enabled.'",
@@ -57382,7 +57382,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1197,
+          "line": 1198,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`blocklistedTags must contain at most ${MAX_BLOCKLISTED_TAG_IDS} valid keyword IDs.`",
@@ -58664,7 +58664,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 690,
+          "line": 692,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'activeProfileId is invalid.'",
@@ -60916,7 +60916,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1232,
+          "line": 1233,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must contain at most ${MAX_BLOCKLISTED_GENRE_IDS} valid genre IDs.`",
@@ -61978,7 +61978,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1538,
+          "line": 1539,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must not end with a slash.`",
@@ -62125,7 +62125,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2396,
+          "line": 2412,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'Connect a Jellyfin server before enabling bridge sign-in.'",
@@ -62255,7 +62255,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1997,
+          "line": 2013,
           "kind": "app-error-candidate",
           "field": "message",
           "expression": "'Server not found'",
@@ -62900,7 +62900,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1861,
+          "line": 1862,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'User missing from request.'",
@@ -62908,7 +62908,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1953,
+          "line": 1969,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'User missing from request.'",
@@ -63926,7 +63926,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1340,
+          "line": 1341,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'otherUsersAvailability must be show, distinguish, or hide.'",
@@ -64261,7 +64261,7 @@
       "callsites": [
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 774,
+          "line": 776,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'serviceType is invalid.'",
@@ -66220,7 +66220,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2748,
+          "line": 2764,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Jellyfin is not configured.'",
@@ -67113,7 +67113,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1299,
+          "line": 1300,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'ageGate.defaultRestricted must be a boolean.'",
@@ -67816,7 +67816,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1678,
+          "line": 1679,
           "kind": "app-error-candidate",
           "field": "message",
           "expression": "'Log symlink must target a file in the log directory.'",
@@ -68274,7 +68274,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1256,
+          "line": 1257,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`enabledMediaCategories.${key} must be a boolean.`",
@@ -68425,7 +68425,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1691,
+          "line": 1692,
           "kind": "app-error-candidate",
           "field": "message",
           "expression": "'Log path must resolve to one private regular file.'",
@@ -69888,7 +69888,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2215,
+          "line": 2231,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Episode order can only be set for an existing TV library.'",
@@ -69896,7 +69896,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 2616,
+          "line": 2632,
           "kind": "authored-message-field",
           "field": "message",
           "expression": "'Episode order can only be set for an existing TV library.'",
@@ -71705,7 +71705,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 816,
+          "line": 817,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "error instanceof Error ? error.message : 'tls.mode is invalid.'",
@@ -71824,7 +71824,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1149,
+          "line": 1150,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'locale must be a supported locale.'",
@@ -73164,7 +73164,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1620,
+          "line": 1621,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'streamingRequestPolicy.allowUserOverride must be a boolean.'",
@@ -73974,7 +73974,7 @@
       "callsites": [
         {
           "path": "server/routes/settings/index.ts",
-          "line": 1468,
+          "line": 1469,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'defaultFrontend must be native, lumen, or external.'",
@@ -74286,7 +74286,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 465,
+          "line": 466,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a boolean.`",
@@ -74300,7 +74300,7 @@
         },
         {
           "path": "server/routes/settings/index.ts",
-          "line": 548,
+          "line": 549,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "`${fieldName} must be a boolean.`",
@@ -74789,7 +74789,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 849,
+          "line": 851,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'port is invalid.'",
@@ -74797,7 +74797,7 @@
         },
         {
           "path": "server/utils/servarrSettings.ts",
-          "line": 959,
+          "line": 961,
           "kind": "authored-message-field",
           "field": "error",
           "expression": "'port is invalid.'",
@@ -94252,7 +94252,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 816,
+      "line": 817,
       "kind": "authored-message-field",
       "field": "error",
       "expression": "error instanceof Error ? error.message : 'tls.mode is invalid.'",
@@ -94261,7 +94261,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 847,
+      "line": 848,
       "kind": "authored-message-field",
       "field": "error",
       "expression": "error instanceof Error ? error.message : 'tls.hosts is invalid.'",
@@ -94270,7 +94270,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 900,
+      "line": 901,
       "kind": "authored-message-field",
       "field": "error",
       "expression": "error instanceof Error ? error.message : 'PORT is invalid.'",
@@ -94279,7 +94279,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1511,
+      "line": 1512,
       "kind": "authored-message-field",
       "field": "error",
       "expression": "parsed.error.replaceAll('applicationUrl', 'lumenPublicUrl')",
@@ -94288,7 +94288,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1572,
+      "line": 1573,
       "kind": "authored-message-field",
       "field": "error",
       "expression": "error instanceof Error\n            ? error.message\n            : 'downloadPathMappings must contain valid path mappings.'",
@@ -94297,7 +94297,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1624,
+      "line": 1625,
       "kind": "authored-message-variable",
       "field": "rejectionMessage",
       "expression": "parseOptionalBoundedString(\n      policy.rejectionMessage,\n      {\n        fieldName: 'streamingRequestPolicy.rejectionMessage',\n        maxLength: MAX_STREAMING_REQUEST_REJECTION_MESSAGE_LENGTH,\n      }\n    )",
@@ -94306,7 +94306,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1749,
+      "line": 1750,
       "kind": "authored-message-variable",
       "field": "parseLogMessages",
       "expression": "(\n  logContent: string,\n  filter: string[],\n  searchRegexp?: RegExp\n): LogMessage[] => {\n  const logs: LogMessage[] = [];\n  const logMessageProperties = [\n    'timestamp',\n    'level',\n    'label',\n    'message',\n    'data',\n  ];\n\n  logContent.split('\\n').forEach((line) => {\n    if (!line.length || Buffer.byteLength(line, 'utf8') > MAX_LOG_LINE_BYTES) {\n      return;\n    }\n\n    let logMessage: LogMessage & Record<string, unknown>;\n    try {\n      logMessage = JSON.parse(line);\n    } catch {\n      return;\n    }\n\n    if (\n      !filter.includes(logMessage.level) ||\n      typeof logMessage.message !== 'string'\n    ) {\n      return;\n    }\n\n    if (\n      !Object.keys(logMessage).every((key) =>\n        logMessageProperties.includes(key)\n      )\n    ) {\n      Object.keys(logMessage)\n        .filter((prop) => !logMessageProperties.includes(prop))\n        .forEach((prop) => {\n          set(logMessage, `data.${prop}`, logMessage[prop]);\n        });\n    }\n\n    if (searchRegexp) {\n      if (\n        // label and data are sometimes undefined\n        !searchRegexp.test(logMessage.label ?? '') &&\n        !searchRegexp.test(logMessage.message) &&\n        !deepLogValueStrings(logMessage.data ?? {}).some((val) =>\n          searchRegexp.test(val)\n        )\n      ) {\n        return;\n      }\n    }\n\n    logs.push(redactSecrets(logMessage));\n  });\n\n  return logs;\n}",
@@ -94315,7 +94315,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1873,
+      "line": 1874,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94324,7 +94324,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1877,
+      "line": 1878,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedMain.error",
@@ -94333,7 +94333,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1904,
+      "line": 1920,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94342,7 +94342,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1911,
+      "line": 1927,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedNetwork.error",
@@ -94351,7 +94351,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1971,
+      "line": 1987,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94360,7 +94360,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 1980,
+      "line": 1996,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedPlex.error",
@@ -94369,7 +94369,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2044,
+      "line": 2060,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94378,7 +94378,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2044,
+      "line": 2060,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94387,7 +94387,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2052,
+      "line": 2068,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "e.message",
@@ -94396,7 +94396,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2102,
+      "line": 2118,
       "kind": "persisted-message-assignment",
       "field": "message",
       "expression": "e.message.split(':')[0]",
@@ -94405,7 +94405,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2110,
+      "line": 2126,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "e.message",
@@ -94414,7 +94414,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2135,
+      "line": 2151,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94423,7 +94423,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2139,
+      "line": 2155,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "sync.error",
@@ -94432,7 +94432,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2143,
+      "line": 2159,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "enabledLibraries.error",
@@ -94441,7 +94441,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2147,
+      "line": 2163,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "episodeOrder.error",
@@ -94450,7 +94450,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2198,
+      "line": 2214,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94459,7 +94459,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2198,
+      "line": 2214,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94468,7 +94468,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2267,
+      "line": 2283,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94477,7 +94477,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2267,
+      "line": 2283,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94486,7 +94486,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2284,
+      "line": 2300,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "libraryId.error",
@@ -94495,7 +94495,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2289,
+      "line": 2305,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94504,7 +94504,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2297,
+      "line": 2313,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "type.error",
@@ -94513,7 +94513,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2344,
+      "line": 2360,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94522,7 +94522,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2350,
+      "line": 2366,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "cancel.error",
@@ -94531,7 +94531,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2354,
+      "line": 2370,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "start.error",
@@ -94540,7 +94540,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2377,
+      "line": 2393,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94549,7 +94549,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2385,
+      "line": 2401,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "enabled.error",
@@ -94558,7 +94558,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2431,
+      "line": 2447,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "result.error",
@@ -94567,7 +94567,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2445,
+      "line": 2461,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94576,7 +94576,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2461,
+      "line": 2477,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedJellyfin.error",
@@ -94585,7 +94585,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2532,
+      "line": 2548,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94594,7 +94594,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2532,
+      "line": 2548,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94603,7 +94603,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2542,
+      "line": 2558,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "ApiErrorCode.InvalidUrl",
@@ -94612,7 +94612,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2547,
+      "line": 2563,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "ApiErrorCode.InvalidUrl",
@@ -94621,7 +94621,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2552,
+      "line": 2568,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "e.message",
@@ -94630,7 +94630,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2557,
+      "line": 2573,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "ApiErrorCode.Unknown",
@@ -94639,7 +94639,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2583,
+      "line": 2599,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94648,7 +94648,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2587,
+      "line": 2603,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "sync.error",
@@ -94657,7 +94657,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2591,
+      "line": 2607,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "enabledLibraries.error",
@@ -94666,7 +94666,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2595,
+      "line": 2611,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "episodeOrder.error",
@@ -94675,7 +94675,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2647,
+      "line": 2663,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "ApiErrorCode.SyncErrorGroupedFolders",
@@ -94684,7 +94684,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2653,
+      "line": 2669,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "ApiErrorCode.SyncErrorNoLibraries",
@@ -94693,7 +94693,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2733,
+      "line": 2749,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94702,7 +94702,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2733,
+      "line": 2749,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error instanceof Error ? error.message : String(error)",
@@ -94711,7 +94711,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2801,
+      "line": 2817,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94720,7 +94720,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2807,
+      "line": 2823,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "cancel.error",
@@ -94729,7 +94729,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2811,
+      "line": 2827,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "start.error",
@@ -94738,7 +94738,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2835,
+      "line": 2851,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedBody.error",
@@ -94747,7 +94747,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2848,
+      "line": 2864,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedTautulli.error",
@@ -94756,7 +94756,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2863,
+      "line": 2879,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "e.message",
@@ -94765,7 +94765,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2944,
+      "line": 2960,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "e.message",
@@ -94774,7 +94774,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2968,
+      "line": 2984,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedSearch.error",
@@ -94783,7 +94783,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 2976,
+      "line": 2992,
       "kind": "authored-message-field",
       "field": "message",
       "expression": "parsedFilter.error",
@@ -94792,7 +94792,7 @@
     },
     {
       "path": "server/routes/settings/index.ts",
-      "line": 3023,
+      "line": 3039,
       "kind": "authored-message-field",
       "field": "errorMessage",
       "expression": "error.message",

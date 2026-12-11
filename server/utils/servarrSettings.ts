@@ -610,11 +610,13 @@ export const parseSonarrSettings = (
   );
   if ('error' in enableSeasonFolders) return enableSeasonFolders;
 
+  const requestedMonitorNewItems =
+    settings.monitorNewItems ?? current?.monitorNewItems ?? 'all';
   const monitorNewItems =
-    settings.monitorNewItems === 'all' ||
-    settings.monitorNewItems === 'none' ||
-    settings.monitorNewItems === 'latest'
-      ? settings.monitorNewItems
+    requestedMonitorNewItems === 'all' ||
+    requestedMonitorNewItems === 'none' ||
+    requestedMonitorNewItems === 'latest'
+      ? requestedMonitorNewItems
       : undefined;
 
   if (!monitorNewItems) {

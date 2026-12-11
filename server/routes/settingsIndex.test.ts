@@ -1205,6 +1205,21 @@ describe('Settings route input validation', () => {
     }
   });
 
+  it('keeps the stored analyzeOnPlayback when a Plex body omits it', () => {
+    const plex: PlexSettings = {
+      name: 'Stored Plex',
+      machineId: 'stored-machine',
+      ip: 'plex.local',
+      port: 32400,
+      useSsl: false,
+      analyzeOnPlayback: true,
+      libraries: [],
+    };
+    const parsed = parsePlexSettingsBody({ ip: 'plex.local' }, plex);
+    assert.ok('value' in parsed);
+    assert.strictEqual(parsed.value.analyzeOnPlayback, true);
+  });
+
   it('allowlists media-server connection fields', () => {
     const plex: PlexSettings = {
       name: 'Stored Plex',

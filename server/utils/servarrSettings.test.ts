@@ -7,9 +7,11 @@ import {
   parseKapowarrSettings,
   parseLidarrSettings,
   parseMylarSettings,
+  parseRadarrSettings,
   parseReadarrSettings,
   parseServarrConnectionSettings,
   parseSonarrSettings,
+  parseWhisparrSettings,
   preserveServarrConnectionSecret,
   resolveSonarrMonitorNewItems,
 } from './servarrSettings';
@@ -239,6 +241,71 @@ describe('Servarr settings validation', () => {
 
     assert.ok('value' in result);
     assert.equal(result.value.monitorNewItems, 'latest');
+  });
+
+  it('keeps the stored Sonarr monitoring mode when a body omits it', () => {
+    const body = {
+      ...baseSettings,
+      seriesType: 'standard',
+      animeSeriesType: 'anime',
+      animeTags: [],
+      enableSeasonFolders: true,
+    };
+    const created = parseSonarrSettings(body);
+    assert.ok('value' in created);
+    assert.equal(created.value.monitorNewItems, 'all');
+    const saved = parseSonarrSettings({ ...body, monitorNewItems: 'none' });
+    assert.ok('value' in saved);
+    const preserved = parseSonarrSettings(body, saved.value);
+    assert.ok('value' in preserved);
+    assert.equal(preserved.value.monitorNewItems, 'none');
+  });
+
+  it('keeps a stored downloadQueueSize when a body omits it', () => {
+    const sonarrBody = {
+      ...baseSettings,
+      seriesType: 'standard',
+      animeSeriesType: 'anime',
+      animeTags: [],
+      enableSeasonFolders: true,
+    };
+    const radarrBody = { ...baseSettings, minimumAvailability: 'released' };
+    const cases = [
+      ['radarr', parseRadarrSettings, radarrBody],
+      ['sonarr', parseSonarrSettings, sonarrBody],
+      ['whisparr', parseWhisparrSettings, radarrBody],
+    ] as const;
+    for (const [name, parse, body] of cases) {
+      const saved = (parse as (b: unknown, c?: unknown) => unknown)({
+        ...body,
+        downloadQueueSize: 250,
+      }) as { value?: { downloadQueueSize: number }; error?: string };
+      assert.ok(saved.value, `${name}: ${saved.error}`);
+      const preserved = (parse as (b: unknown, c?: unknown) => unknown)(
+        body,
+        saved.value
+      ) as { value?: { downloadQueueSize: number }; error?: string };
+      assert.ok(preserved.value, `${name}: ${preserved.error}`);
+      assert.equal(preserved.value.downloadQueueSize, 250, name);
+    }
+  });
+
+  it('keeps the stored Sonarr season type when a body omits it', () => {
+    const body = {
+      ...baseSettings,
+      seriesType: 'standard',
+      animeSeriesType: 'anime',
+      animeTags: [],
+      enableSeasonFolders: true,
+    };
+    const saved = parseSonarrSettings({
+      ...body,
+      defaultSeasonType: 'automatic',
+    });
+    assert.ok('value' in saved);
+    const preserved = parseSonarrSettings(body, saved.value);
+    assert.ok('value' in preserved);
+    assert.equal(preserved.value.defaultSeasonType, 'automatic');
   });
 
   it('rejects unknown Sonarr monitoring modes', () => {

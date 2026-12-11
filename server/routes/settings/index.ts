@@ -86,6 +86,7 @@ import type {
   TautulliSettings,
 } from '@server/lib/settings';
 import { MetadataProviderType, getSettings } from '@server/lib/settings';
+import { diffMainSettings } from '@server/lib/settings/mainSettingsAudit';
 import logger from '@server/logger';
 import { isAuthenticated } from '@server/middleware/auth';
 import {
@@ -1877,13 +1878,28 @@ settingsRoutes.post(
       return res.status(400).json({ message: parsedMain.error });
     }
 
+    let before: typeof settings.main | undefined;
     const main = await runWithConfigurationAdmissions(
       ['jellyfin', 'oidc', 'plex'],
       () =>
-        settings.persistSection('main', (current) =>
-          merge({}, current, preserveRedactedSecrets(parsedMain.value, current))
-        )
+        settings.persistSection('main', (current) => {
+          before = current;
+          return merge(
+            {},
+            current,
+            preserveRedactedSecrets(parsedMain.value, current)
+          );
+        })
     );
+
+    const changed = before ? diffMainSettings(before, main) : [];
+    if (changed.length > 0) {
+      logger.info('Main settings changed', {
+        label: 'Settings',
+        userId: req.user?.id,
+        changed,
+      });
+    }
 
     return res.status(200).json(filteredMainSettings(req.user!, main));
   })
